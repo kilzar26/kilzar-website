@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kilzar KRAI | Vehicle Intelligence With Memory, Evidence & Verification</title>
+<meta name="description" content="Kilzar KRAI is an aftermarket vehicle-intelligence platform in development, built around persistent per-vehicle history, evidence-backed diagnostics, repair verification, local-first intelligence, and human control. Try KRAI Casebook or explore Kilzar Auto Connect for repair shops.">
+<meta name="theme-color" content="#141412">
+<link rel="canonical" href="https://kilzartech.com/">
+<link rel="icon" href="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/favicon.svg">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kilzartech.com/">
+<meta property="og:title" content="Kilzar KRAI | Vehicle Intelligence With Memory, Evidence & Verification">
+<meta property="og:description" content="Vehicle intelligence that remembers the history, follows the evidence, and checks what changed after repair.">
+<meta property="og:image" content="https://kilzartech.com/assets/social-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kilzar KRAI">
+<meta name="twitter:description" content="Memory. Evidence. Verification.">
+<meta name="twitter:image" content="https://kilzartech.com/assets/social-preview.jpg">
+<link rel="preload" href="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/kilzar-signature-car.webp" as="image" fetchpriority="high">
+<style>
+:root{--bg:#020914;--bg2:#031225;--panel:#06172a;--line:#123653;--text:#f4f8ff;--muted:#9eb2cc;--cyan:#37d9ff;--blue:#1677ff;--navy:#06152a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1220px,92%);margin:auto}
+.ambient{position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(circle at 78% 10%,#0b315b 0,transparent 28%),radial-gradient(circle at 18% 62%,#051b34 0,transparent 30%),#020914}.ambient canvas{width:100%;height:100%;opacity:.55}.scan{position:absolute;inset:0;background:linear-gradient(transparent 0 49%,#38dfff08 50%,transparent 51%);background-size:100% 8px;mask-image:linear-gradient(to bottom,black,transparent 80%);opacity:.35}
+.top{position:sticky;top:0;z-index:50;background:#020914dc;backdrop-filter:blur(20px) saturate(140%);border-bottom:1px solid #10243a}.nav{height:90px;display:flex;align-items:center;justify-content:space-between}.brand img{width:250px;max-width:47vw;display:block;filter:drop-shadow(0 0 18px #168bff22)}.links{display:flex;align-items:center;gap:30px;color:#a9bad1}.links a{position:relative;transition:.25s}.links a:not(.contactlink):after{content:"";position:absolute;left:0;right:100%;bottom:-8px;height:1px;background:var(--cyan);transition:.25s}.links a:hover{color:white}.links a:hover:after{right:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid #1b6089;border-radius:13px;padding:13px 20px;font-weight:750;background:#07182bc9;transition:.25s}.btn:hover{transform:translateY(-2px);border-color:#36dfff;box-shadow:0 10px 35px #00a8ff1e}.btn.primary{border:0;background:linear-gradient(135deg,#159cff,#1654dc);box-shadow:0 12px 40px #006cff35}.btn.primary span{margin-left:12px;transition:.25s}.btn.primary:hover span{transform:translateX(4px)}.btn.ghost{background:#06142680}
+.hero-section{position:relative;min-height:calc(100vh - 90px);overflow:hidden;border:0}.hero{min-height:760px;display:grid;grid-template-columns:.92fr 1.08fr;gap:20px;align-items:center;padding:58px 0 78px}.hero-copy{z-index:4}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--cyan);font-size:13px;letter-spacing:.25em;font-weight:850;text-transform:uppercase}.pulse{width:7px;height:7px;border-radius:50%;background:#69f5ff;box-shadow:0 0 0 0 #69f5ff88;animation:pulse 2s infinite}.hero h1{font-size:clamp(56px,6.25vw,92px);line-height:.94;letter-spacing:-.06em;margin:24px 0}.grad,.section-title span,.statement span{background:linear-gradient(90deg,#f7fbff,#52e4ff 45%,#247cff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:19px;color:#a9bad1;max-width:680px}.actions{display:flex;gap:14px;margin-top:30px}.trustline{display:flex;align-items:center;gap:12px;margin-top:38px;color:#627e9d;font-size:10px;font-weight:800;letter-spacing:.16em}.trustline i{width:22px;height:1px;background:#1c5c80}
+.hero-stage{position:relative;min-height:610px;isolation:isolate;transform-style:preserve-3d}.hero-stage:before{content:"";position:absolute;width:70%;height:46%;right:3%;bottom:10%;background:#087cff28;filter:blur(80px);border-radius:50%;z-index:-2;animation:breathe 5s ease-in-out infinite}.hero-car{position:absolute;width:112%;max-width:none;right:-10%;top:10%;height:78%;object-fit:cover;object-position:center;mix-blend-mode:screen;filter:contrast(1.08) saturate(1.2) drop-shadow(0 30px 50px #000b);mask-image:radial-gradient(ellipse 70% 63% at 56% 50%,#000 58%,transparent 100%);animation:carFloat 5.5s ease-in-out infinite;z-index:2}
+.halo{position:absolute;border:1px solid #2edbff4f;border-radius:50%;z-index:0;animation:orbit 18s linear infinite}.halo-a{width:480px;height:480px;right:1%;top:7%}.halo-b{width:390px;height:210px;right:8%;top:23%;transform:rotate(28deg);animation-duration:13s;animation-direction:reverse}.halo-c{width:520px;height:170px;right:-4%;top:33%;transform:rotate(-18deg);animation-duration:22s}.data-ring{position:absolute;border-radius:50%;border:1px dashed #1b91c966;z-index:1}.ring-a{width:240px;height:240px;right:25%;top:28%;animation:spin 12s linear infinite}.ring-b{width:315px;height:315px;right:19%;top:22%;border-style:solid;border-color:#176a9b35;animation:spin 20s linear infinite reverse}.light-sweep{position:absolute;width:46%;height:120%;top:-10%;left:38%;background:linear-gradient(90deg,transparent,#72ecff14,transparent);transform:skewX(-18deg);filter:blur(3px);animation:sweep 6s ease-in-out infinite;z-index:4}.node{position:absolute;width:7px;height:7px;border-radius:50%;background:#72f5ff;box-shadow:0 0 18px #72f5ff;z-index:5}.n1{right:5%;top:27%;animation:blink 2.3s infinite}.n2{right:22%;bottom:15%;animation:blink 3.1s infinite .5s}.n3{left:20%;top:18%;animation:blink 2.7s infinite 1s}.hud{position:absolute;z-index:6;padding:10px 13px;border:1px solid #25cfff4d;background:#031326b8;backdrop-filter:blur(8px);border-radius:8px;box-shadow:0 10px 30px #0006;animation:hudFloat 4s ease-in-out infinite}.hud b{display:block;color:#dffaff;font-size:10px;letter-spacing:.16em}.hud span{display:block;color:#4da4ca;font-size:8px;letter-spacing:.11em}.hud-a{right:1%;top:20%}.hud-b{left:4%;bottom:17%;animation-delay:-2s}.scroll-cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;color:#52718f;font-size:9px;letter-spacing:.22em}.scroll-cue i{display:block;width:1px;height:35px;margin-top:8px;background:linear-gradient(var(--cyan),transparent);animation:scrollLine 1.8s infinite}
+section{padding:110px 0;border-top:1px solid #0b2136;position:relative}.section-title{font-size:clamp(40px,5vw,66px);line-height:1.03;letter-spacing:-.045em;margin:12px 0 18px}.sub{color:var(--muted);max-width:780px;font-size:18px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}.card{position:relative;overflow:hidden;padding:30px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#081a2dcc,#03101fcc);min-height:220px;transition:.35s cubic-bezier(.2,.8,.2,1)}.card:before{content:"";position:absolute;left:0;top:0;width:46px;height:1px;background:var(--cyan);box-shadow:0 0 15px var(--cyan)}.card:hover{transform:translateY(-8px);border-color:#2588b8;box-shadow:0 24px 70px #0008}.card-glow{position:absolute;width:130px;height:130px;border-radius:50%;background:#0aa8ff18;filter:blur(30px);right:-30px;top:-30px;transition:.3s}.card:hover .card-glow{background:#0aa8ff2b;transform:scale(1.3)}.card h3{font-size:22px}.card p{color:var(--muted)}.num{color:#36dfff;font-size:11px;letter-spacing:.2em;font-weight:850}.corner{position:absolute;right:20px;bottom:12px;font-size:48px;font-weight:900;color:#ffffff08}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.status{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:9px 15px;border:1px solid #155277;border-radius:999px;color:#9feeff;font-size:11px;letter-spacing:.13em}.status i{width:7px;height:7px;border-radius:50%;background:#50f3c9;box-shadow:0 0 12px #50f3c9;animation:blink 2s infinite}
+.krai-viz{min-height:410px;position:relative;border:1px solid #123e5d;border-radius:28px;background:radial-gradient(circle at 28% 50%,#0b65a02e,transparent 35%),linear-gradient(145deg,#07192cdd,#020b16dd);overflow:hidden;padding:48px 42px 42px 52%}.krai-core{position:absolute;width:125px;height:125px;left:18%;top:34%;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff 0 2%,#62f3ff 5%,#168fff 31%,#052d59 64%,#01050c 78%);box-shadow:0 0 60px #0aa8ff88;animation:float 4s ease-in-out infinite}.krai-orbit{position:absolute;left:8%;top:20%;width:240px;height:190px;border:1px solid #21cfff55;border-radius:50%;animation:orbit 10s linear infinite}.krai-orbit.o2{transform:rotate(62deg);animation-duration:15s;animation-direction:reverse}.krai-copy{position:relative;z-index:2}.krai-copy small{color:var(--cyan);font-weight:900;letter-spacing:.25em}.krai-copy strong{display:block;font-size:27px;line-height:1.15;margin:12px 0}.krai-copy p{color:var(--muted)}
+.statement{font-size:clamp(32px,4vw,54px);line-height:1.1;letter-spacing:-.04em}.vision-section{background:linear-gradient(90deg,#020914,#05182b 52%,#020914)}.vision-panel{position:relative;padding:38px;border:1px solid #164364;border-radius:22px;background:#061426aa;color:#b6c8dc;font-size:18px}.vision-line{position:absolute;left:-1px;top:32px;width:2px;height:80px;background:linear-gradient(var(--cyan),#1a6fff);box-shadow:0 0 18px #23d8ff}.muted-small{color:#6884a2;font-size:14px}
+.contact{display:grid;grid-template-columns:1fr .85fr;align-items:center;gap:40px;padding:50px;border:1px solid #17466b;border-radius:28px;background:radial-gradient(circle at 82% 12%,#0d4f8566,transparent 38%),linear-gradient(145deg,#07192d,#03101f);box-shadow:0 30px 100px #0005}.contact-cta{position:relative;padding:28px;border:1px solid #246b95;border-radius:18px;background:#061a2d;transition:.3s}.contact-cta:hover{transform:translateY(-5px);border-color:#49e2ff;box-shadow:0 18px 60px #0aa8ff20}.contact-cta small{display:block;color:#4ecfff;letter-spacing:.18em;font-size:10px}.contact-cta strong{display:block;margin-top:8px;font-size:clamp(18px,2vw,25px)}.contact-cta b{position:absolute;right:25px;top:50%;transform:translateY(-50%);font-size:26px;color:#6feaff}
+.footer{padding:36px 0;color:#7f96b1;border-top:1px solid #10243a}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.reveal{opacity:1;transform:none}.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}.js .reveal.visible{opacity:1;transform:none}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes orbit{50%{transform:rotate(180deg) scaleX(.84)}to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-12px)}}@keyframes carFloat{50%{transform:translate3d(0,-9px,0) scale(1.012)}}@keyframes breathe{50%{opacity:.65;transform:scale(1.08)}}@keyframes sweep{0%,18%{transform:translateX(-120%) skewX(-18deg);opacity:0}45%{opacity:1}75%,100%{transform:translateX(130%) skewX(-18deg);opacity:0}}@keyframes blink{50%{opacity:.25;transform:scale(.75)}}@keyframes hudFloat{50%{transform:translateY(-7px)}}@keyframes pulse{70%{box-shadow:0 0 0 9px #69f5ff00}}@keyframes scrollLine{0%{transform:scaleY(.2);transform-origin:top;opacity:.2}50%{transform:scaleY(1);opacity:1}100%{transform:translateY(12px);opacity:0}}
+@media(max-width:900px){.links a:not(.contactlink){display:none}.links{gap:10px}.hero{grid-template-columns:1fr;padding-top:55px}.hero-stage{min-height:470px}.hero-car{width:105%;right:-3%;top:5%}.grid{grid-template-columns:1fr}.split,.contact{grid-template-columns:1fr}.krai-viz{padding-left:48%;}.hero h1{font-size:clamp(52px,12vw,78px)}section{padding:80px 0}.nav{height:76px}.brand img{width:210px}.hud{display:none}}
+@media(max-width:560px){.hero-stage{min-height:360px}.hero-car{width:125%;right:-14%;height:82%}.halo-a{width:320px;height:320px}.halo-b,.halo-c,.trustline{display:none}.krai-viz{padding:250px 25px 28px}.krai-core{left:calc(50% - 62px);top:70px}.krai-orbit{left:calc(50% - 120px);top:40px}.contact{padding:30px}.actions{flex-wrap:wrap}.brand img{width:185px}.contactlink{padding:10px 14px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Final production QA: accessibility, mobile navigation, focus, stability */
+.skip-link{position:fixed;left:12px;top:-60px;z-index:1000;background:#fff;color:#02101f;padding:10px 14px;border-radius:8px;font-weight:800}
+.skip-link:focus{top:12px}
+:focus-visible{outline:2px solid #57e5ff;outline-offset:4px}
+.menu-toggle{display:none;border:1px solid #1b6089;background:#07182b;border-radius:10px;width:46px;height:42px;padding:10px;cursor:pointer}
+.menu-toggle span{display:block;height:2px;background:#dff7ff;margin:5px 0;transition:.25s}
+.hero-car{content-visibility:auto}
+@media(max-width:900px){
+  .menu-toggle{display:block;position:relative;z-index:60}
+  .links{position:fixed;left:4%;right:4%;top:82px;display:none!important;flex-direction:column;align-items:stretch;gap:4px;padding:18px;background:#03101ff5;border:1px solid #164364;border-radius:16px;box-shadow:0 28px 70px #000b;backdrop-filter:blur(18px)}
+  .links.open{display:flex!important}
+  .links a,.links a:not(.contactlink){display:block!important;padding:12px 14px;border-radius:9px}
+  .links a:hover{background:#082039}
+  .contactlink{margin-top:7px;text-align:center}
+  body.menu-open{overflow:hidden}
+}
+
+/* KRAI concept films */
+.video-hero .hero{display:flex;position:relative;z-index:2;min-height:690px}
+.video-hero .hero-copy{max-width:720px}.hero-background-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7}
+.hero-video-shade{position:absolute;inset:0;background:linear-gradient(90deg,#020914f5 0%,#020914ce 42%,#02091452 100%)}
+.background-toggle{position:absolute;right:4%;bottom:24px;z-index:5;padding:10px 14px;border:1px solid #618498;background:#061426df;color:#fff;border-radius:9px;cursor:pointer}
+.film-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:32px}.film-card{padding:22px;border:1px solid var(--line);border-radius:18px;background:#061426}
+.film-card h3{margin:0;font-size:24px}.film-card p{color:var(--muted);margin:10px 0 22px}.krai-film{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background:#000;object-fit:contain}
+.film-note{font-size:13px;color:var(--muted);margin-top:24px}@media(max-width:900px){.film-grid{grid-template-columns:1fr}.video-hero .hero{min-height:670px}.hero-video-shade{background:#020914bc}}
+
+/* KRAI public development story */
+.video-hero .hero-copy{max-width:850px}.video-hero h1{font-size:clamp(3rem,5.7vw,5.7rem);line-height:1.04;letter-spacing:-.045em}.video-hero .lead{max-width:650px}.video-hero .hero{min-height:760px}.journey-section{background:linear-gradient(120deg,rgba(10,52,79,.35),rgba(2,9,20,.7));border-block:1px solid rgba(83,201,255,.13)}.journey-grid{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:22px;padding:0;margin:45px 0 30px}.journey-grid li{position:relative;padding:24px 18px;border-top:1px solid #267897}.journey-grid li>span{font-size:38px;font-weight:700;color:#43cced;opacity:.8}.journey-grid h3{font-size:18px;line-height:1.4;margin:20px 0 10px}.journey-grid p{color:#a3b4c7;line-height:1.65;font-size:15px}.progress-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}.progress-card{padding:38px;border:1px solid #1d3e53;border-radius:22px;background:linear-gradient(145deg,#0d2031,#06111e)}.progress-card h3{font-size:30px;margin:25px 0 15px}.progress-card p{color:#abbccc;line-height:1.8;margin-bottom:24px}.phase{font-size:11px;letter-spacing:.16em;border:1px solid #2e617d;border-radius:30px;padding:9px 13px;color:#72c9e8;display:inline-block}.phase.available{color:#91e9cb;border-color:#326a60}.design-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:1px solid #1b3345;margin-top:40px;padding-top:30px}.design-strip strong,.design-strip span{display:block}.design-strip strong{font-size:16px;margin-bottom:9px}.design-strip span{font-size:14px;color:#92a7ba}.film-card{display:flex;flex-direction:column}.film-card video{margin-top:auto}.film-card p{min-height:52px}@media(max-width:900px){.journey-grid{grid-template-columns:repeat(2,1fr)}.journey-grid li:last-child{grid-column:1/-1}.video-hero .hero{min-height:700px}}@media(max-width:600px){.journey-grid,.progress-grid,.design-strip{grid-template-columns:1fr}.journey-grid{gap:5px}.progress-card{padding:26px}.video-hero h1{font-size:3rem}.video-hero .hero{min-height:720px}.design-strip{gap:24px}}
+
+.founder-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}.founder-signature{display:flex;align-items:center;gap:18px;margin-top:36px}.founder-monogram{display:grid;place-items:center;width:62px;height:62px;border-radius:18px;border:1px solid #2b6c89;background:linear-gradient(145deg,#102c44,#061320);font-size:21px;color:#67dcf8;font-weight:700}.founder-signature strong,.founder-signature div>span{display:block}.founder-signature strong{font-size:18px}.founder-signature div>span{font-size:13px;color:#92a7ba;margin-top:7px}.founder-story{padding-top:35px}.founder-story p{line-height:1.85;color:#a9bdcf;margin:0 0 24px}.founder-story .founder-opening{font-size:27px;line-height:1.45;color:#eef7ff;letter-spacing:-.02em}.text-link{display:inline-flex;gap:16px;color:#68dcf4;text-decoration:none;font-weight:600;line-height:1.6}.text-link:hover{color:white}.faq-section{background:rgba(7,21,34,.65);border-block:1px solid #163245}.faq-list{margin-top:40px;max-width:960px}.faq-list details{border-bottom:1px solid #203b50}.faq-list summary{list-style:none;cursor:pointer;padding:25px 42px 25px 0;position:relative;font-size:19px;font-weight:600}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:'+';position:absolute;right:7px;top:20px;font-size:28px;color:#50d0ed}.faq-list details[open] summary:after{content:'−'}.faq-list details>div{padding:0 42px 28px 0;max-width:820px}.faq-list p{color:#a9bdcf;line-height:1.8;margin:0 0 14px}.faq-list summary:focus-visible{outline:2px solid #59d5fa;outline-offset:4px}@media(max-width:900px){.founder-grid{grid-template-columns:1fr;gap:20px}.founder-story{padding-top:0}}@media(max-width:600px){.faq-list summary{font-size:17px}.founder-story .founder-opening{font-size:24px}}
+
+/* Kilzar 2026 proof-first homepage additions */
+.products-section{background:linear-gradient(180deg,rgba(3,18,37,.35),rgba(2,9,20,.8))}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.product-card{position:relative;overflow:hidden;padding:28px;border:1px solid #17415e;border-radius:22px;background:linear-gradient(145deg,#0b1d30,#04101e);box-shadow:0 18px 50px #0004}
+.product-card h3{font-size:28px;margin:22px 0 12px}.product-card p{color:#a9bdcf}.product-platform{background:radial-gradient(circle at 80% 0,#0d689444,transparent 30%),linear-gradient(145deg,#0b1d30,#04101e)}
+.product-status{display:inline-flex;padding:7px 11px;border:1px solid #2e617d;border-radius:99px;font-size:10px;font-weight:800;letter-spacing:.14em;color:#84dff5}.product-status.live{border-color:#356d61;color:#8be8c8}.product-status.developing{border-color:#285d82;color:#6bdcff}
+.product-shot{margin:22px -8px 0;border-radius:16px;overflow:hidden;border:1px solid #1c415b;background:#020914}.product-shot img{display:block;width:100%;height:190px;object-fit:cover;object-position:top}
+.product-detail{font-size:13px!important;color:#6fa4bc!important}.btn.compact{padding:11px 16px;margin-top:8px}.autoconnect-mark{margin-top:28px;display:flex;align-items:center;gap:14px;padding:18px;border:1px solid #19415b;border-radius:16px;background:#071625}.autoconnect-mark>span{display:grid;place-items:center;width:54px;height:54px;border-radius:14px;background:linear-gradient(145deg,#0e5477,#072539);color:#7ce7ff;font-weight:900;letter-spacing:.05em}.autoconnect-mark b,.autoconnect-mark small{display:block}.autoconnect-mark b{font-size:15px;letter-spacing:.08em}.autoconnect-mark small{font-size:9px;letter-spacing:.16em;color:#6f9bb3;margin-top:4px}
+.problem-section{background:linear-gradient(90deg,#020914,#05182b 52%,#020914)}
+.differentiation-grid .card{min-height:260px}
+.journey-grid.six{grid-template-columns:repeat(3,1fr)}.journey-grid li em{display:inline-block;margin-top:14px;font-size:9px;letter-spacing:.13em;color:#62cfe9;font-style:normal;border:1px solid #24516a;border-radius:99px;padding:5px 8px}
+.proof-section{background:radial-gradient(circle at 80% 50%,#0b4c7440,transparent 35%),#020914}.proof-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}.proof-points{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}.proof-points span{padding:8px 11px;border:1px solid #1f4c68;border-radius:99px;color:#94cfe0;font-size:12px}.proof-image{padding:14px;border:1px solid #174564;border-radius:24px;background:#071422;box-shadow:0 28px 80px #0008}.proof-image img{display:block;width:100%;border-radius:14px}
+.architecture-section{background:linear-gradient(180deg,#031326,#020914)}
+.paths-section{background:linear-gradient(100deg,#020914,#06192c 50%,#020914)}.path-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:42px}.path-card{padding:38px;border:1px solid #19445e;border-radius:24px;background:linear-gradient(145deg,#0a1d30,#04111f)}.path-card small{color:#5bdcf8;letter-spacing:.18em;font-weight:800}.path-card h3{font-size:30px;margin:18px 0 10px}.path-card p{color:#a8bdcf;max-width:520px;margin-bottom:26px}
+.timeline{margin-top:44px;border-left:1px solid #1d506d}.timeline article{display:grid;grid-template-columns:130px 1fr;gap:28px;position:relative;padding:0 0 34px 30px}.timeline article:before{content:"";position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:#4ce3ff;box-shadow:0 0 15px #4ce3ff}.timeline time{font-size:11px;letter-spacing:.16em;color:#64d9ef;font-weight:850;padding-top:2px}.timeline h3{margin:0 0 7px;font-size:20px}.timeline p{margin:0;color:#91a9bd}
+.contact-options{display:grid;gap:14px}.contact-options .contact-cta{min-height:108px}
+@media(max-width:1000px){.product-grid{grid-template-columns:1fr 1fr}.product-platform{grid-column:1/-1}.proof-grid{grid-template-columns:1fr}.journey-grid.six{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.product-grid,.path-grid,.journey-grid.six{grid-template-columns:1fr}.product-platform{grid-column:auto}.timeline article{grid-template-columns:1fr;gap:8px;padding-left:24px}.proof-image{padding:8px}.product-shot img{height:auto}}
+
+/* Branded legal / utility pages */
+.legal-body{min-height:100vh;background:radial-gradient(circle at 80% 0,#0a355522,transparent 30%),var(--bg);color:var(--text)}
+.legal-top{height:86px;border-bottom:1px solid #10243a;background:#020914e8;display:flex;align-items:center;padding:0 4%}.legal-top img{width:235px;max-width:70vw}
+.legal-wrap{width:min(880px,90%);margin:0 auto;padding:80px 0 100px}.legal-wrap h1{font-size:clamp(46px,8vw,78px);line-height:1;margin:16px 0 22px;letter-spacing:-.05em}.legal-wrap h2{font-size:25px;margin:42px 0 12px}.legal-wrap p{color:#a9bdcf;line-height:1.85}.legal-lead{font-size:20px!important;max-width:700px}.legal-wrap section{padding:0;border:0}.legal-wrap a{color:#63ddf7}.legal-back{margin-top:50px!important}.legal-footer{border-top:1px solid #10243a;color:#718da8;padding:28px 5%;text-align:center;font-size:13px}.notfound{padding-top:120px;min-height:65vh}
+
+/* Product / thesis subpages */
+.page-hero{padding:120px 0 100px;border-top:0;background:radial-gradient(circle at 82% 16%,#0a4a7340,transparent 28%)}
+.page-hero .narrow{max-width:980px}.page-hero h1{font-size:clamp(52px,7vw,88px);line-height:.98;letter-spacing:-.055em;margin:20px 0 24px}
+.page-split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.page-split h1{font-size:clamp(48px,6vw,76px)}
+@media(max-width:900px){.page-split{grid-template-columns:1fr}.page-hero{padding:88px 0 72px}}
+
+/* Evidence-first workflow UI */
+.workflow-mini{margin:24px 0 8px;display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;gap:8px;align-items:center;padding:18px;border:1px solid #19445e;border-radius:16px;background:#061522}
+.workflow-mini span{padding:9px 10px;border:1px solid #24516a;border-radius:10px;background:#0a2031;color:#c8eaf2;font-size:12px;text-align:center}.workflow-mini b{color:#50d9f3}
+.workflow-panel{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;gap:10px;align-items:stretch;padding:24px;border:1px solid #1b4b68;border-radius:22px;background:linear-gradient(145deg,#0a2032,#04111f);box-shadow:0 28px 80px #0007}
+.workflow-panel div{padding:18px 14px;border:1px solid #214b64;border-radius:14px;background:#071826}.workflow-panel small,.workflow-panel strong,.workflow-panel span{display:block}.workflow-panel small{color:#57dcef;font-weight:800;letter-spacing:.14em}.workflow-panel strong{margin:10px 0 6px}.workflow-panel span{color:#8faabd;font-size:12px;line-height:1.45}.workflow-panel i{align-self:center;color:#55d9f1;font-style:normal;font-size:22px}
+.proof-image img{max-height:620px;object-fit:cover;object-position:top}
+.product-shot img[src*="casebook-proof"]{object-position:top}
+@media(max-width:900px){.workflow-panel{grid-template-columns:1fr}.workflow-panel i{transform:rotate(90deg);justify-self:center}.workflow-mini{grid-template-columns:1fr}.workflow-mini b{transform:rotate(90deg);justify-self:center}}
+
+.product-status.early{border-color:#7c6740;color:#f1c978;background:#7c5a1517}
+.form-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:54px;align-items:start}.pilot-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:30px;border:1px solid #1b4b68;border-radius:22px;background:linear-gradient(145deg,#091c2e,#04111f);box-shadow:0 24px 70px #0005}.pilot-form label{display:grid;gap:8px;color:#a8c0d1;font-size:13px;font-weight:700}.pilot-form input,.pilot-form select,.pilot-form textarea{width:100%;padding:13px 14px;border:1px solid #285069;border-radius:11px;background:#061523;color:#e7f5fb;font:inherit}.pilot-form input:focus,.pilot-form select:focus,.pilot-form textarea:focus{outline:2px solid #42dfff55;border-color:#49dff8}.pilot-form .full{grid-column:1/-1}.pilot-form .check{display:flex;grid-column:1/-1;align-items:flex-start;gap:10px;font-weight:500}.pilot-form .check input{width:auto;margin-top:4px}.pilot-form button.full{grid-column:1/-1}
+@media(max-width:850px){.form-section{grid-template-columns:1fr}.pilot-form{grid-template-columns:1fr}.pilot-form .full{grid-column:1}.pilot-form .check{grid-column:1}}
+
+.contact-form-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:54px;align-items:start}.contact-direct{margin-top:28px;padding:18px 0;border-top:1px solid #19384f}.contact-direct small,.contact-direct a{display:block}.contact-direct small{font-size:11px;letter-spacing:.16em;color:#6fa4bc;text-transform:uppercase;font-weight:800}.contact-direct a{margin-top:8px;color:#71e4fb;font-size:20px;font-weight:700}.contact-form{margin-top:0}@media(max-width:850px){.contact-form-layout{grid-template-columns:1fr}}
+
+/* KILZAR SIGNATURE / Automotive editorial direction / 2026-12-10 */
+:root{--bg:#141412;--bg2:#22221f;--panel:#242420;--line:#4c4a43;--text:#eeeae2;--muted:#c5beb1;--cyan:#d1a27d;--blue:#b47b51;--navy:#1d1d1a;--ivory:#e9e3d8;--ink:#24231f;--copper:#b47b51}
+body{background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+.ambient{display:none}.top,.legal-top{background:#141412f7;border-color:#47443c;backdrop-filter:blur(14px)}.nav{height:78px}.brand img,.legal-top img{filter:grayscale(1) brightness(1.8);width:220px}.links{color:#e5dfd4;gap:24px;font-size:14px}.links a:hover{color:#fff}.links a:not(.contactlink):after{background:var(--cyan)}
+.btn,.btn.ghost,.btn.primary{border:1px solid #b8aa9a;border-radius:2px;background:transparent;box-shadow:none;color:inherit;font-weight:650;letter-spacing:.01em;padding:13px 20px}.btn.primary{background:#e7ded0;color:#24231f;border-color:#e7ded0}.btn:hover{transform:none;box-shadow:none;background:#b47b51;color:#141412;border-color:#b47b51}.btn.primary:hover{background:#f3eee4;color:#141412}.menu-toggle{background:#242420;border-color:#8c8274;border-radius:2px}.menu-toggle span{background:#eeeae2}
+:focus-visible{outline:3px solid #d5a279;outline-offset:4px}.eyebrow,.num,.text-link,.timeline time,.path-card small,.contact-direct small,.contact-direct a,.legal-wrap a{color:#d1a27d}.eyebrow{font-size:11px;letter-spacing:.19em;font-weight:700}.grad,.section-title span,.statement span{background:none;color:#d1a27d}.lead,.sub,.card p,.product-card p,.path-card p,.founder-story p,.faq-list p,.timeline p,.legal-wrap p{color:var(--muted)}.section-title{font-weight:500;letter-spacing:-.055em;line-height:1.01}.section-title span{font-weight:500}.js .reveal,.js .reveal.visible{opacity:1;transform:none;transition:none}
+section{border-color:#48453d;padding:94px 0}.signature-home section[id]{scroll-margin-top:90px}.signature-hero{padding:0;min-height:0;display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);background:var(--ivory);color:var(--ink);border:0;align-items:stretch}
+.signature-hero-copy{padding:clamp(42px,7vw,116px) 5vw 54px 6vw;display:flex;flex-direction:column;justify-content:center}.signature-hero-copy .eyebrow{color:#745039}.signature-hero h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(64px,6.5vw,112px);line-height:.92;letter-spacing:-.07em;margin:30px 0}.signature-hero h1 span{color:#9b5936}.signature-hero .lead{color:#4a4741;font-size:clamp(17px,1.4vw,21px);max-width:490px;margin:0}.signature-hero .actions{align-items:flex-start;flex-wrap:wrap;gap:12px}.signature-hero .btn.primary{background:#24231f;border-color:#24231f;color:#fff}.signature-hero .btn.ghost{border-color:#777168;color:#24231f}.signature-hero .btn:hover{background:#b47b51;color:#141412;border-color:#b47b51}.signature-status{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#655f55;margin:36px 0 0}.signature-hero-art{position:relative;margin:0;min-width:0;min-height:610px;background:#242420;overflow:hidden}.signature-hero-art img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:70% 50%;display:block}.signature-hero-art figcaption{position:absolute;bottom:18px;right:18px;color:white;background:#141412cc;padding:7px 10px;font-size:9px;letter-spacing:.12em}
+.signature-films{background:#141412}.signature-heading{display:grid;grid-template-columns:1.2fr .8fr;align-items:end;gap:50px}.signature-heading .sub{margin:0 0 20px}.film-grid{gap:32px;margin-top:40px}.film-card{padding:0;border:0;border-radius:0;background:transparent;min-width:0}.krai-film{border-radius:0;aspect-ratio:16/9;object-fit:contain;background:#0a0a09;order:0}.film-card video{margin-top:0}.film-meta{display:flex;justify-content:space-between;margin:20px 0 10px;color:#c2a38b;letter-spacing:.12em;font-size:11px}.film-card h3{font-size:29px;font-weight:500;letter-spacing:-.035em;margin:0}.film-card p{min-height:0;margin:10px 0 14px}.film-note{border-top:1px solid #48453d;padding-top:22px;color:#bfb7aa}.signature-original{margin:0 0 24px;min-width:0}.signature-original img{width:100%;display:block;object-fit:cover;aspect-ratio:16/10}.signature-original figcaption{font-size:11px;color:#a59b8c;margin-top:10px;letter-spacing:.08em}
+.products-section,.proof-section,.paths-section{background:var(--ivory);color:var(--ink)}.products-section .section-title span,.proof-section .section-title span,.paths-section .section-title span,.products-section .eyebrow,.proof-section .eyebrow,.paths-section .eyebrow,.products-section .text-link,.paths-section .path-card small{color:#875232}.products-section .sub,.products-section .product-card p,.proof-section .sub,.paths-section .sub,.paths-section .path-card p{color:#504b42}.products-section .btn,.proof-section .btn,.paths-section .btn{color:#24231f;border-color:#777168}.products-section .btn.primary,.proof-section .btn.primary,.paths-section .btn.primary{background:#24231f;color:#fff;border-color:#24231f}.products-section .btn:hover,.proof-section .btn:hover,.paths-section .btn:hover{background:#b47b51;color:#141412;border-color:#b47b51}
+.product-grid{gap:32px;grid-template-columns:repeat(2,minmax(0,1fr))}.product-card,.product-platform,.path-card,.card,.proof-image,.contact,.contact-cta,.pilot-form,.workflow-panel,.workflow-panel div,.workflow-mini,.workflow-mini span,.progress-card,.vision-panel{border-radius:0;box-shadow:none;background:transparent;border:0}.product-card{padding:24px 0;border-top:1px solid #a79e8f}.product-platform{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:45px;align-items:start}.product-platform .signature-original{grid-column:2;grid-row:1/6}.product-platform .product-status{justify-self:start}.product-platform .text-link{align-self:start}.product-card h3,.path-card h3{font-weight:500;letter-spacing:-.04em}.product-shot{margin:20px 0;border:1px solid #bbb2a4;border-radius:0;background:#d8d1c4}.product-shot img{height:clamp(180px,20vw,300px);object-fit:contain}.product-status,.product-status.live,.product-status.developing,.product-status.early{color:inherit;border-color:currentColor;background:transparent;border-radius:0;letter-spacing:.1em}.product-detail{color:#655f55!important}.workflow-mini{padding:0;border:0;display:flex;flex-wrap:wrap;gap:6px}.workflow-mini span{background:#dcd3c5;color:#24231f;border:1px solid #afa79b;padding:6px}.workflow-mini b{color:#875232}.problem-section,.journey-section,.architecture-section,.faq-section,.page-hero,.legal-body{background:#1b1b18;border-color:#48453d}.problem-section,.architecture-section{background:#141412}.card{min-height:0;padding:26px 0;border-top:1px solid #6a6256}.card:before{display:none}.card:hover{transform:none;box-shadow:none;border-color:#c69773}.card h3{font-weight:500;font-size:25px;letter-spacing:-.03em}.differentiation-grid .card{min-height:0}.journey-grid li{border-color:#766b5b;padding:20px 14px}.journey-grid li>span,.journey-grid li em{color:#d1a27d}.journey-grid li em{border-radius:0;border-color:#6a6256}.journey-grid p{color:var(--muted)}.proof-points span{border:1px solid #a79e8f;border-radius:0;color:#504b42}.proof-image{padding:0}.proof-image img{border-radius:0;object-fit:contain}.path-card{padding:25px 0;border-top:1px solid #a79e8f}.timeline{border-color:#6a6256}.timeline article:before{background:#d1a27d;box-shadow:none}.founder-monogram{border-radius:0;background:#242420;border-color:#8b7a68;color:#d1a27d}.founder-signature div>span{color:var(--muted)}.faq-list details{border-color:#575147}.faq-list summary:after{color:#d1a27d}.faq-list summary:focus-visible{outline-color:#d1a27d}.pilot-form{border:1px solid #655d51;padding:30px}.pilot-form label,.contact-direct small{color:#ded7cc}.pilot-form input,.pilot-form select,.pilot-form textarea{background:#242420;border-color:#766b5b;border-radius:0;color:#f0e9de}.pilot-form input:focus,.pilot-form select:focus,.pilot-form textarea:focus{outline:2px solid #d1a27d;border-color:#d1a27d}.contact-direct,.footer,.legal-footer{border-color:#48453d;color:#c5beb1}.workflow-panel{border:1px solid #766b5b;padding:20px}.workflow-panel div{border:1px solid #766b5b}.workflow-panel small,.workflow-panel i{color:#d1a27d}.workflow-panel span{color:var(--muted)}.contact{border:1px solid #766b5b}.contact-cta{border:1px solid #766b5b}.contact-cta small,.contact-cta b{color:#d1a27d}.contact-cta:hover{border-color:#d1a27d;box-shadow:none}.footer a:hover{color:white}
+@media(max-width:1050px){.signature-hero{grid-template-columns:1fr}.signature-hero-copy{padding:56px 6% 38px}.signature-hero-art{min-height:0;aspect-ratio:16/9}.signature-hero-art img{object-position:center}.signature-hero h1{font-size:clamp(65px,10vw,100px)}}
+@media(max-width:900px){.nav{height:76px}.links{top:80px;background:#1b1b18;border:1px solid #766b5b;border-radius:0;box-shadow:none}.links a,.links a:not(.contactlink){border-radius:0}.links a:hover{background:#39352e}.signature-heading{grid-template-columns:1fr;gap:12px}.signature-heading .sub{margin:0}.product-platform{display:block}.product-platform .signature-original{margin-top:22px}.product-grid{grid-template-columns:1fr}.product-platform{grid-column:auto}section{padding:68px 0}.signature-hero{padding:0}.film-grid{gap:40px}}
+@media(max-width:560px){.signature-hero-copy{padding:42px 6% 32px}.signature-hero h1{font-size:clamp(56px,13vw,78px);margin:22px 0}.signature-hero-art{aspect-ratio:4/3}.signature-hero-art img{object-position:70% center}.signature-hero-art figcaption{font-size:8px;bottom:9px;right:9px}.signature-hero .actions{flex-direction:column;align-items:stretch}.signature-hero .actions .btn{justify-content:space-between}.signature-status{margin-top:24px}.film-card h3{font-size:25px}.brand img{width:180px}.pilot-form{padding:18px}.signature-heading .sub{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+.signature-live-link{display:inline-block;align-self:flex-start;color:#574735;text-decoration:underline;text-underline-offset:4px;font-size:14px;margin-top:19px}
+.film-featured{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.75fr);gap:32px;align-items:center;border-bottom:1px solid #48453d;padding-bottom:36px}.film-featured .film-meta{margin-top:0}.feature-film-copy{min-width:0}@media(max-width:900px){.film-featured{display:flex;flex-direction:column;align-items:stretch;gap:18px;padding-bottom:26px}}</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://kilzartech.com/#organization",
+      "name":"Kilzar Technologies LLC",
+      "url":"https://kilzartech.com/",
+      "logo":"https://kilzartech.com/assets/logo.svg",
+      "email":"hello@kilzartech.com",
+      "founder":{"@type":"Person","name":"Ahmad Kilzar"}
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"KRAI Casebook",
+      "applicationCategory":"AutomotiveApplication",
+      "operatingSystem":"Web",
+      "url":"https://kilzartech.com/casebook/",
+      "description":"A free pilot for recording vehicle symptoms, repair evidence, interventions and follow-up checks."
+    }
+  ]
+}
+</script>
+</head>
+<body class="signature-home"><div style="background:#ded3c3;color:#24231f;text-align:center;padding:9px 16px;font:12px system-ui">KILZAR SIGNATURE / Website preview. Contact form inactive.</div>
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Kilzar Technologies home"><img src="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/logo.svg" alt="Kilzar Technologies"></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="links" aria-label="Primary navigation">
+      <a href="https://kilzartech.com/krai">KRAI</a>
+      <a href="#films">Films</a>
+      <a href="#products">Products</a>
+      <a href="#loop">How it works</a>
+      <a href="#progress">Progress</a>
+      <a href="#company">About</a>
+      <a class="btn contactlink" href="#contact">Talk to us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content"><div id="home"></div>
+
+<section class="hero-section signature-hero" aria-labelledby="signature-title">
+  <div class="signature-hero-copy">
+    <div class="eyebrow">KILZAR TECHNOLOGIES / KRAI</div>
+    <h1 id="signature-title">Beyond<br>the machine<span>.</span></h1>
+    <p class="lead">Imagine a vehicle that remembers its story, understands your questions and helps you follow the evidence.</p>
+    <div class="actions"><a class="btn primary" href="#films">Watch the KRAI films <span>→</span></a><a class="btn ghost" href="https://kilzartech.com/krai">Discover KRAI →</a></div>
+    <a class="signature-live-link" href="https://kilzartech.com/casebook/">Try Casebook free →</a><p class="signature-status">Automotive intelligence · Platform in active development</p>
+  </div>
+  <figure class="signature-hero-art"><img src="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/kilzar-signature-car.webp" alt="Concept visualization of a graphite grand tourer in a sculptural studio" fetchpriority="high" width="1600" height="896"><figcaption>01 / KILZAR VISION — CONCEPT IMAGERY</figcaption></figure>
+</section>
+<section id="films" class="signature-films" aria-labelledby="films-title">
+  <div class="wrap">
+    <div class="signature-heading"><div><div class="eyebrow">THE KRAI FILMS / 01</div><h2 id="films-title" class="section-title">See the idea<br>come to life.</h2></div><p class="sub">From the driver's seat to the repair history, explore the future we are building. These concept films illustrate the vision, not a currently shipping in-car assistant.</p></div>
+    <div class="film-grid">
+<article class="film-card film-featured"><video class="krai-film" controls playsinline preload="none" poster="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-conversation-cover-v1.jpg" aria-label="KRAI The Conversation concept film"><source src="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-conversation-concept-v1.mp4" type="video/mp4"></video><div class="feature-film-copy"><div class="film-meta"><span>NEW / DRIVER INTERACTION CONCEPT</span><span>0:15</span></div><h3>KRAI — The conversation</h3><p>Imagine asking your vehicle about a recurring symptom. KRAI is being developed to remember vehicle history, review evidence and help verify repairs.</p><p class="film-note">AI-generated concept visualization. Not footage of a live product.</p><a class="text-link" href="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-conversation-concept-v1.mp4">Open video directly</a></div></article>
+      <article class="film-card"><video class="krai-film" controls playsinline preload="none" poster="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-film-brand-cover.jpg" aria-label="KRAI Brand Film"><source src="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-brand-film.mp4" type="video/mp4"><a href="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-brand-film.mp4">Open film</a></video><div class="film-meta"><span>01 / BRAND FILM</span><span>1:00</span></div><h3>KRAI — The vision</h3><p>The original Kilzar KRAI brand film.</p><a class="text-link" href="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-brand-film.mp4">Open video directly →</a></article>
+      <article class="film-card"><video class="krai-film" controls playsinline preload="none" poster="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-film-driver-cover.jpg" aria-label="KRAI Driver Concept"><source src="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-driver-concept.mp4" type="video/mp4"><a href="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-driver-concept.mp4">Open film</a></video><div class="film-meta"><span>02 / DRIVER CONCEPT</span><span>1:06</span></div><h3>A conversation with your car</h3><p>A conceptual driver and KRAI interaction.</p><a class="text-link" href="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/video/krai-driver-concept.mp4">Open video directly →</a></article>
+    </div>
+    <p class="film-note">Conceptual visualizations. KRAI remains in active development. Casebook is available today; no public KRAI vehicle-control features are offered.</p>
+  </div>
+</section>
+
+<section id="products" class="products-section">
+  <div class="wrap reveal">
+    <div class="eyebrow">01 / What's real today</div>
+    <h2 class="section-title">One company.<br><span>Three clear layers.</span></h2>
+    <p class="sub">KRAI is the long-term intelligence platform. Casebook and Auto Connect are practical on-ramps available today for vehicle owners and repair shops.</p>
+    <div class="product-grid">
+      <article class="product-card product-platform">
+<figure class="signature-original"><img src="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/automotive-hero.jpg" alt="Original Kilzar automotive concept artwork" loading="lazy"><figcaption>THE ORIGINAL KILZAR VISION / CONCEPT IMAGERY</figcaption></figure>
+        <div class="product-status developing">PLATFORM / IN DEVELOPMENT</div>
+        <h3>Kilzar KRAI</h3>
+        <p>Vehicle-native intelligence designed around longitudinal memory, evidence provenance, learned baselines, cross-system reasoning, and post-repair verification.</p>
+        <a class="text-link" href="https://kilzartech.com/krai">Explore the platform <span>→</span></a>
+      </article>
+      <article class="product-card">
+        <div class="product-status live">FREE PILOT / LIVE</div>
+        <div class="product-shot"><img src="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/casebook-populated-proof.png" alt="KRAI Casebook showing a fictional sample repair case with before, action, and follow-up evidence" loading="lazy"></div>
+        <h3>KRAI Casebook</h3>
+        <p>Start with a symptom. Record the scan or observation, what was done, and a follow-up check. Keep the before-and-after story on your device and export a backup.</p>
+        <a class="btn primary compact" href="https://kilzartech.com/casebook/">Open Casebook →</a>
+      </article>
+      <article class="product-card">
+        <div class="product-status early">EARLY SHOP PILOT / SIGNUP</div>
+        <div class="product-shot"><img src="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/autoconnect-demo.png" alt="Auto Connect interactive demo intake form" loading="lazy"></div>
+        <div class="workflow-mini" aria-label="Auto Connect workflow">
+          <span>Customer request</span><b>→</b><span>Shop inbox</span><b>→</b><span>Callback</span><b>→</b><span>Booked / Closed</span>
+        </div>
+        <h3>Kilzar Auto Connect</h3>
+        <p>A lightweight multilingual customer-intake and callback layer for independent repair shops—built to complement existing shop software, not replace it.</p>
+        <p class="product-detail">English · Spanish · Arabic · New / Contacted / Booked / Closed</p>
+        <a class="btn ghost compact" href="https://kilzartech.com/auto-connect">Explore Auto Connect →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="krai" class="problem-section">
+  <div class="wrap reveal">
+    <div class="eyebrow">02 / Why KRAI</div>
+    <h2 class="section-title">A code is a moment.<br><span>A vehicle is a history.</span></h2>
+    <p class="sub">Most diagnostic tools tell you what the vehicle reports now. KRAI is being built to understand what changed, what evidence supports a hypothesis, what repair was performed, and whether the result actually improved.</p>
+    <div class="grid differentiation-grid">
+      <article class="card"><div class="num">01 / MEMORY</div><h3>Persistent per-vehicle context</h3><p>Keep observations, symptoms, diagnostic evidence, interventions, and outcomes connected over time.</p></article>
+      <article class="card"><div class="num">02 / EVIDENCE</div><h3>Reasoning you can inspect</h3><p>Link diagnostic hypotheses back to raw evidence, provenance, uncertainty, and the checks that support them.</p></article>
+      <article class="card"><div class="num">03 / VERIFICATION</div><h3>Close the repair loop</h3><p>Compare the vehicle after intervention against its prior baseline and learn what actually changed.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="loop" class="journey-section">
+  <div class="wrap reveal">
+    <div class="eyebrow">03 / The KRAI loop</div>
+    <h2 class="section-title">Diagnosis should not end<br><span>when the repair starts.</span></h2>
+    <p class="sub">The core KRAI development case is longitudinal: baseline → deviation → evidence → diagnosis → intervention → post-repair verification → updated baseline.</p>
+    <ol class="journey-grid six">
+      <li><span>01</span><h3>Learn the baseline</h3><p>Build a vehicle-specific picture of normal behavior.</p><em>FOUNDATION</em></li>
+      <li><span>02</span><h3>Detect a deviation</h3><p>Connect symptoms and measurements to what changed.</p><em>IN DEVELOPMENT</em></li>
+      <li><span>03</span><h3>Follow the evidence</h3><p>Preserve raw evidence and provenance behind each hypothesis.</p><em>IN DEVELOPMENT</em></li>
+      <li><span>04</span><h3>Diagnose carefully</h3><p>Rank causes, uncertainty, and the next useful checks.</p><em>IN DEVELOPMENT</em></li>
+      <li><span>05</span><h3>Record intervention</h3><p>Keep the repair and relevant context in lifetime history.</p><em>FOUNDATION</em></li>
+      <li><span>06</span><h3>Verify the result</h3><p>Compare post-repair behavior and update the learned baseline.</p><em>ACTIVE PRIORITY</em></li>
+    </ol>
+  </div>
+</section>
+
+<section id="proof" class="proof-section">
+  <div class="wrap proof-grid reveal">
+    <div class="proof-copy">
+      <div class="eyebrow">04 / Proof before promises</div>
+      <h2 class="section-title">Start with what<br><span>already works.</span></h2>
+      <p class="sub">Casebook is a real, usable step toward longitudinal vehicle memory. It does not diagnose or connect to the vehicle; it gives owners a structured way to preserve symptoms, evidence, repairs, and follow-up checks now.</p>
+      <div class="proof-points">
+        <span>Local browser storage</span>
+        <span>Export / import backup</span>
+        <span>Repair follow-up checks</span>
+        <span>No advertising trackers</span>
+      </div>
+      <a class="btn primary" href="https://kilzartech.com/casebook/">Try Casebook free →</a>
+    </div>
+    <div class="proof-image"><img src="https://raw.githubusercontent.com/kilzar26/kilzar-website/bc818615111cb0a585567dc15007229bb49a8a40/assets/casebook-populated-proof.png" alt="KRAI Casebook showing a fictional sample repair case with documented follow-up" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="architecture" class="architecture-section">
+  <div class="wrap reveal">
+    <div class="eyebrow">05 / How we're building it</div>
+    <h2 class="section-title">Intelligence with<br><span>boundaries and provenance.</span></h2>
+    <p class="sub">The architecture is being shaped around durable vehicle knowledge and explicit authority boundaries—not a chatbot that happens to sit in a car.</p>
+    <div class="grid">
+      <article class="card"><div class="num">VEHICLE MEMORY</div><h3>Longitudinal by design</h3><p>Per-vehicle history and learned baselines are treated as first-class system state.</p></article>
+      <article class="card"><div class="num">LOCAL-FIRST</div><h3>Close to the vehicle</h3><p>Local processing and resilience guide the architecture so core intelligence does not depend entirely on remote services.</p></article>
+      <article class="card"><div class="num">GUARDIAN</div><h3>Authority is explicit</h3><p>Development diagnostic interfaces are read-only today; no public vehicle-control features are offered. Any future action path must be capability-gated, auditable, and fail closed.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="paths" class="paths-section">
+  <div class="wrap reveal">
+    <div class="eyebrow">06 / Two practical paths</div>
+    <h2 class="section-title">For owners today.<br><span>For shops today.</span></h2>
+    <div class="path-grid">
+      <article class="path-card"><small>VEHICLE OWNERS</small><h3>Keep the repair story.</h3><p>Use Casebook to preserve symptoms, repairs, evidence, and what happened afterward.</p><a class="btn primary" href="https://kilzartech.com/casebook/">Use Casebook →</a></article>
+      <article class="path-card"><small>INDEPENDENT REPAIR SHOPS</small><h3>Capture the customer story.</h3><p>Use Auto Connect to collect repair requests in three languages and organize callbacks without replacing your shop-management system.</p><a class="btn ghost" href="https://kilzartech.com/auto-connect">Explore Auto Connect →</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="progress">
+  <div class="wrap reveal">
+    <div class="eyebrow">07 / Progress</div>
+    <h2 class="section-title">Clear about what exists today.<br><span>Careful about what comes next.</span></h2>
+    <p class="sub">Kilzar is deliberately separating what exists today from what is still under development.</p>
+    <div class="timeline">
+      <article><time>JUL 2026</time><div><h3>Kilzar Technologies LLC established</h3><p>The company foundation and operating infrastructure were put in place.</p></div></article>
+      <article><time>SEP 2026</time><div><h3>Longitudinal vehicle-history work deepened</h3><p>Development focused on keeping vehicle-specific history connected with traceable diagnostic evidence and repeatable replay testing.</p></div></article>
+      <article><time>SEP 2026</time><div><h3>Casebook pilot made public</h3><p>A usable repair-history tool became the first public KRAI-adjacent product.</p></div></article>
+      <article><time>OCT 2026</time><div><h3>Auto Connect shop pilot signup opened</h3><p>Kilzar prepared a multilingual repair-request and callback workflow for early independent-shop pilots.</p></div></article>
+      <article><time>NOW</time><div><h3>Proving the complete repair-verification loop</h3><p>The active KRAI priority is a reproducible vehicle case that connects baseline, change, evidence, repair, and post-repair verification before broader feature expansion.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="company">
+  <div class="wrap founder-grid reveal">
+    <div>
+      <div class="eyebrow">08 / Founder & company</div>
+      <h2 class="section-title">Built around<br><span>real vehicle problems.</span></h2>
+      <div class="founder-signature"><span class="founder-monogram" aria-hidden="true">AK</span><div><strong>Ahmad Kilzar</strong><span>Founder · Kilzar Technologies LLC · Colorado</span></div></div>
+    </div>
+    <div class="founder-story">
+      <p class="founder-opening">Why should every repair visit start from zero?</p>
+      <p>Kilzar Technologies was founded to build intelligent systems that connect software with real-world machines. KRAI applies that mission to vehicles: remembering history, following evidence, learning from interventions, and making uncertainty visible rather than hiding it.</p>
+      <p>The company is developing carefully: diagnostic interfaces remain read-only today, proof comes before broader claims, and any future vehicle interaction must pass explicit safety and authority boundaries.</p>
+      <a class="text-link" href="#contact">Talk with Kilzar Technologies <span>→</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq-section">
+  <div class="wrap reveal">
+    <div class="eyebrow">09 / Questions</div>
+    <h2 class="section-title">Clear answers.<br><span>No inflated claims.</span></h2>
+    <div class="faq-list">
+      <details><summary>Can I use KRAI today?</summary><div><p>The full KRAI platform is in active research and development. KRAI Casebook is live today. Kilzar Auto Connect is accepting inquiries for early repair-shop pilots.</p></div></details>
+      <details><summary>Does KRAI diagnose or control my vehicle today?</summary><div><p>No public KRAI product currently controls a vehicle. Development diagnostic interfaces are read-only, and no public vehicle-control features are offered. Casebook itself does not connect to the vehicle or provide automated diagnosis.</p></div></details>
+      <details><summary>What makes KRAI different from an AI chatbot connected to OBD data?</summary><div><p>KRAI's development target is persistent per-vehicle history, evidence provenance, learned baselines, cross-system reasoning, and post-repair verification. Conversation is one interface to that vehicle-specific context.</p></div></details>
+      <details><summary>What does local-first mean?</summary><div><p>It is an architectural direction: keep important processing and vehicle history close to the user where practical, while preserving resilience and privacy. It is not a claim that every planned capability is already fully offline.</p></div></details>
+      <details><summary>How can a repair shop work with Kilzar?</summary><div><p>Independent shops can explore Auto Connect now or contact Kilzar to discuss pilot use, feedback, integrations, or future KRAI collaboration.</p><a class="text-link" href="mailto:hello@kilzartech.com?subject=Repair%20Shop%20Pilot%20Inquiry">Contact Kilzar →</a></div></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact-form-layout reveal">
+    <div>
+      <div class="eyebrow">10 / Talk to Kilzar</div>
+      <h2 class="section-title">Different audience.<br><span>Clear next step.</span></h2>
+      <p class="sub">Repair shops, automotive partners, researchers, accelerator teams, investors, and press can reach Kilzar Technologies through one focused channel.</p>
+      <div class="contact-direct"><small>Prefer email?</small><a href="mailto:hello@kilzartech.com">hello@kilzartech.com</a></div>
+    </div>
+    <div class="pilot-form"><h3>Contact Kilzar Technologies</h3><p>Contact forms are disabled in this visual preview. Visit the official site to send an inquiry.</p><a class="btn primary full" href="https://kilzartech.com/#contact">Official contact page</a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap foot">
+    <span>© 2026 Kilzar Technologies LLC · Colorado, USA</span>
+    <span><a href="https://kilzartech.com/privacy">Privacy</a> · <a href="https://kilzartech.com/terms">Terms</a></span>
+  </div>
+</footer>
+<script>document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{let t=document.getElementById(a.getAttribute('href').slice(1));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}}));
+const b=document.querySelector('.menu-toggle'),n=document.querySelector('.links');if(b&&n){const close=()=>{n.classList.remove('open');b.setAttribute('aria-expanded','false');document.body.classList.remove('menu-open')};b.addEventListener('click',()=>{const o=!n.classList.contains('open');n.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));document.body.classList.toggle('menu-open',o)});n.querySelectorAll('a').forEach(x=>x.addEventListener('click',close));addEventListener('keydown',e=>{if(e.key==='Escape')close()})}</script>
+</body>
+</html>
