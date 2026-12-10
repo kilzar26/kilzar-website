@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141412">
+<title>Experience KRAI | Interactive Vehicle Intelligence Concept</title>
+<meta name="description" content="Explore a guided, interactive concept of KRAI vehicle memory, evidence-based reasoning and post-repair verification.">
+<link rel="canonical" href="https://kilzartech.com/experience/">
+<link rel="icon" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/signature.css">
+<link rel="stylesheet" href="/experience/experience.css">
+</head>
+<body class="experience-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="exp-header"><a href="/" aria-label="Kilzar Technologies home"><img src="/assets/logo.svg" alt="Kilzar Technologies" width="152"></a><nav aria-label="Experience navigation"><a href="/#films">Films</a><a href="/krai">KRAI</a><a href="/casebook/">Casebook</a></nav></header>
+<main id="main-content">
+<div class="exp-intro">
+<div><p class="exp-kicker">KILZAR / CONCEPT LAB / 01</p><h1>Your car.<br>Your story<span>.</span></h1><p>Step inside the KRAI vision. Ask a question, see the vehicle's history, and follow the evidence before and after a repair.</p><a class="exp-start" href="#cockpit">Enter the experience <span aria-hidden="true">↓</span></a></div>
+<figure><img src="/assets/kilzar-signature-car.webp" alt="Kilzar graphite vehicle concept" width="1600" height="896"><figcaption>CONCEPT VISUALIZATION / NOT A PRODUCTION VEHICLE</figcaption></figure>
+</div>
+<div class="exp-wrap" id="cockpit">
+<div class="exp-topline"><div><p class="exp-kicker">01 / INTERACTIVE COCKPIT</p><h2>Experience KRAI</h2></div><span class="exp-mode"><i aria-hidden="true"></i> GUIDED SIMULATION</span></div>
+<p class="exp-disclosure">Fictional vehicle and sample observations. Responses are scripted to demonstrate the development vision; this is not connected to a vehicle and does not provide a diagnosis or control any device.</p>
+<div class="exp-scenarios" aria-label="Choose a scenario">
+<button type="button" data-scenario="vibration" aria-pressed="true"><small>01</small><strong>Recurring vibration</strong><span>A symptom returns after service.</span></button>
+<button type="button" data-scenario="warning" aria-pressed="false"><small>02</small><strong>New warning light</strong><span>Understand evidence, not guesses.</span></button>
+<button type="button" data-scenario="repair" aria-pressed="false"><small>03</small><strong>After-repair check</strong><span>What changed after intervention?</span></button>
+</div>
+<div class="exp-cockpit">
+<div class="exp-display">
+<div class="exp-display-top"><span class="exp-wordmark">KRAI<span>.</span></span><span class="exp-vehicle">DEMO VEHICLE / 001</span></div>
+<div class="exp-status" id="status" role="status"><span class="exp-status-label">CURRENT REVIEW</span><strong id="status-title">Waiting for your question</strong><span id="status-text">Select the first driver question below.</span></div>
+<div class="exp-gauges"><div class="exp-gauge"><span>MEMORY</span><strong id="memory">Available</strong></div><div class="exp-gauge"><span>EVIDENCE</span><strong id="evidence">Not reviewed</strong></div><div class="exp-gauge"><span>VERIFICATION</span><strong id="verification">Pending</strong></div></div>
+<div class="exp-data"><div><h3>Vehicle story</h3><ul id="history"><li>Sample vehicle profile</li></ul></div><div><h3>Evidence &amp; next checks</h3><ul id="checks"><li>Waiting for a guided question</li></ul></div></div>
+<div class="exp-guardian"><span>GUARDIAN / DEMONSTRATION</span><strong>Driver stays in control</strong><p id="guardian">No vehicle commands or automated actions are available in this demo.</p></div>
+</div>
+<div class="exp-dialog">
+<div class="exp-dialog-head"><div><p class="exp-kicker">DRIVER / KRAI</p><h3 id="scenario-title">Recurring vibration</h3></div><button type="button" id="reset" class="exp-reset">Reset</button></div>
+<div class="exp-progress" aria-label="Conversation progress"><span id="progress-label">0 / 4 steps</span><div class="exp-track" role="progressbar" aria-label="Scenario progress" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"><i id="progress-fill"></i></div></div>
+<div class="exp-messages" id="messages" role="log" aria-live="polite" aria-relevant="additions"><p class="exp-welcome">Start with the suggested driver question. Each response updates the cockpit.</p></div>
+<div class="exp-controls">
+<p class="exp-question-label">NEXT DRIVER QUESTION</p>
+<button id="ask" type="button" class="exp-ask">Why is my car vibrating again?</button>
+<div class="exp-voice"><button id="speak" type="button" disabled>Listen to KRAI</button><button id="stop" type="button" hidden>Stop voice</button><span id="voice-note">Optional browser voice playback.</span></div>
+</div></div></div>
+<noscript><p class="exp-disclosure">This interactive experience requires JavaScript. You can still watch the <a href="/#films">KRAI films</a>.</p></noscript>
+<div class="exp-bottom"><div><p class="exp-kicker">02 / AVAILABLE TODAY</p><h2>Start with real vehicle history.</h2><p>Casebook records symptoms, observations, repairs and follow-up checks. The complete conversational KRAI platform is still in development.</p></div><a class="exp-start" href="/casebook/">Open Casebook <span aria-hidden="true">→</span></a><a class="exp-link" href="/#contact">Discuss a pilot →</a></div>
+</div></main>
+<footer class="exp-footer"><a href="/">Kilzar Technologies LLC</a><span>Colorado, USA · 2026</span><a href="/privacy">Privacy</a><a href="/terms">Terms</a></footer>
+<script src="/experience/experience.js" defer></script>
+</body>
+</html>
