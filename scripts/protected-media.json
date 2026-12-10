@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "files": {
+    "assets/autoconnect-demo.png": {
+      "bytes": 338978,
+      "sha256": "4178b270ae1ecb6a78f532fea65d85d9192edc3255b8346ec7d2c3cef1d03eaf"
+    },
+    "assets/automotive-hero.jpg": {
+      "bytes": 110084,
+      "sha256": "62cdc5b0c2e098f335a1193604445d77b8862224fda91aa6321f73837e0057db"
+    },
+    "assets/casebook-populated-proof.png": {
+      "bytes": 259463,
+      "sha256": "b26f246bf8bded925a782eca4167585cbe9a4f9a3daee283850059af899b3b06"
+    },
+    "assets/favicon.svg": {
+      "bytes": 441,
+      "sha256": "28b224097faa8b0fe883198c5edace4b9ab6169e030b60d9211f1733d49de29c"
+    },
+    "assets/kilzar-signature-car.webp": {
+      "bytes": 126818,
+      "sha256": "392115f6a933a4e45ce09fddc03daa8d77c19437f45a057348d9740d55d401d2"
+    },
+    "assets/kilzar-vision.png": {
+      "bytes": 1720458,
+      "sha256": "5d5154c8ff9a4299ad9a2b6b408e9fef15680a0b06d369a130a7c6fddd67bbe5"
+    },
+    "assets/logo.svg": {
+      "bytes": 874,
+      "sha256": "8ce3743a0cc2a43ea24547f069855cc8d4ae96ab4ae6c912e93f6907c4cb1305"
+    },
+    "assets/social-preview.jpg": {
+      "bytes": 90399,
+      "sha256": "9815356b57094c8cb685148ea03038934a86ca89cef49ecc5856f793c7bcc9cd"
+    },
+    "assets/video/krai-background.mp4": {
+      "bytes": 1034247,
+      "sha256": "fd54c6b205a4d49a36ec5c77b43e58255c814711979d81fe7fe086668b72caa7"
+    },
+    "assets/video/krai-brand-film.mp4": {
+      "bytes": 16038681,
+      "sha256": "219c75d47965e52fa956292d759c8f5059175fc30e211350167b7424eef34b36"
+    },
+    "assets/video/krai-brand-poster.jpg": {
+      "bytes": 63929,
+      "sha256": "229f03a070d373c9881eb630e13a5abbc4dd62804b3a7d5e5cf4bf30eda82cde"
+    },
+    "assets/video/krai-conversation-concept-v1.mp4": {
+      "bytes": 2592808,
+      "sha256": "fe8ceb968723bacb89745e4d72f2c24e99ea1a6b13a35d6f0bd14165c4ff6694"
+    },
+    "assets/video/krai-conversation-cover-v1.jpg": {
+      "bytes": 29613,
+      "sha256": "fe1fbe5daa0bd4c18038e8734a6e17e9a0ca7862477593f356cfe12a55c2c080"
+    },
+    "assets/video/krai-conversation-feature-cover-v2.jpg": {
+      "bytes": 32287,
+      "sha256": "283a971bedd86551ab439c8109f54364efd969e9ad643964e53cc8dbdc9375e8"
+    },
+    "assets/video/krai-conversation-feature-v2.mp4": {
+      "bytes": 10796379,
+      "sha256": "a9a284c9d998f2f809e4d7a2a939c55d66df91aa84b431f8a09f79c7b7a54647"
+    },
+    "assets/video/krai-driver-concept.mp4": {
+      "bytes": 22091444,
+      "sha256": "4d254cb1b67ae72130451603f31404fbc383d7353be6a78094849b8d9b3034de"
+    },
+    "assets/video/krai-film-brand-cover.jpg": {
+      "bytes": 28368,
+      "sha256": "8bf49c49365657048d9220b78900c93dc1ed6296ed02702aa5be5f62ab937215"
+    },
+    "assets/video/krai-film-driver-cover.jpg": {
+      "bytes": 28121,
+      "sha256": "002c2f45ec2979a8c3e6b116f53a23d30d0cb8886a19af1d054b08aaf5263405"
+    }
+  },
+  "homepageFilms": [
+    "assets/video/krai-conversation-feature-v2.mp4",
+    "assets/video/krai-brand-film.mp4",
+    "assets/video/krai-driver-concept.mp4"
+  ],
+  "homepageImages": [
+    "assets/kilzar-signature-car.webp",
+    "assets/automotive-hero.jpg",
+    "assets/casebook-populated-proof.png",
+    "assets/autoconnect-demo.png"
+  ]
+}
